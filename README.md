@@ -1,4 +1,4 @@
-# Перевод квестов для сборки [Infinite Horizons - Modded Superflat Survival](https://www.curseforge.com/minecraft/modpacks/infinite-horizons-2-superflat-survival)
+# Перевод квестов для сборки [Infinite Horizons - Modded Superflat Survival](https://www.curseforge.com/minecraft/modpacks/modded-super-flat-survival)
 
 ### Также рекомендую вместе с переводом добавить мод [Fastlate](https://www.curseforge.com/minecraft/mc-mods/fastlate), чтобы уменьшить время перезагрузки ресурспаков
 
