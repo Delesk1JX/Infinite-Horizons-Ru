@@ -4,7 +4,7 @@
 
 Установка: Пример для Prism Launcher:
 
-Скопировать с заменой файлы в корневую директорию модпака. Например, C:\Users\user\AppData\Roaming\PrismLauncher\instances\InfiniteHorizons\minecraft
+Скопировать с заменой файлы в корневую директорию сборки. Например, C:\Users\user\AppData\Roaming\PrismLauncher\instances\InfiniteHorizons\minecraft
 
 После запустите игру и проверьте работу перевода.
 
